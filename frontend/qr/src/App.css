@@ -1,0 +1,111 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: #f4f6f9;
+  color: #172033;
+  min-height: 100vh;
+}
+
+/* Main Layout */
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+#root > div {
+  width: 100%;
+  max-width: 440px;
+  padding: 42px 36px;
+  background: #ffffff;
+  border: 1px solid #e5e9f0;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(20, 35, 60, 0.05);
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  font-size: 30px;
+  font-weight: 650;
+  letter-spacing: -1px;
+  color: #172b4d;
+  margin-bottom: 28px;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 14px 15px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  color: #172033;
+  background: #ffffff;
+  border: 1px solid #d8dee9;
+  border-radius: 7px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input::placeholder {
+  color: #929baa;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:active {
+  transform: scale(0.99);
+}
+
+/* QR Image */
+img {
+  display: block;
+  width: 210px;
+  max-width: 100%;
+  height: auto;
+  margin: 28px auto 0;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #e5e9f0;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  #root > div {
+    padding: 32px 22px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
