@@ -6,7 +6,7 @@ function App() {
   const [qrImage, setQrImage] = useState("");
 
   const generateQR = async () => {
-    const response = await fetch("http://127.0.0.1:8000/generate-qr", {
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/generate-qr`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
